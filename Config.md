@@ -3,7 +3,7 @@ Config is located in ``stoneholm.toml``
 # VILLAGE_SIZE
 ``Integer. 0-2147483648 (Default: 12)``
 
-How many iterations of jigsaw generation we do when generating the village.
+How many iterations of jigsaw generation we do when generating the village. You can see this as the maximum amount of rooms you can pass through from the entrance to the end of a tunnel.
 **Increase this to make villages bigger.**
 
 # VILLAGE_MAX_DISTANCE
