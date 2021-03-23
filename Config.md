@@ -1,0 +1,25 @@
+Config is located in ``stoneholm.toml``
+
+# VILLAGE_SIZE
+``Integer. 0-2147483648 (Default: 12)``
+
+How many iterations of jigsaw generation we do when generating the village.
+**Increase this to make villages bigger.**
+
+# VILLAGE_MAX_DISTANCE
+``Integer. 0-2147483648 (Default: 35)``
+
+Minimum distance in chunks between villages. Must be greater than ``VILLAGE_MIN_DISTANCE``.
+**Lower this if you find villages too be too uncommon.**
+
+# VILLAGE_MIN_DISTANCE
+``Integer. 0-2147483648 (Default: 18)``
+
+Minimum distance in chunks between villages. Must be smaller than ``VILLAGE_MAX_DISTANCE``.
+**Lower this if you find villages too be too uncommon.**
+
+# VILLAGE_MAX_DISTANCE_ABOVE_SEALEVEL 
+``Integer. 0-2147483648 (Default: 12)``
+
+Max blocks above sea level (Y63) that a village entrance can spawn. This is used to stop villages from spawning up on hills and growing into the air.
+**Raise this if you are okay with the risk and want villages in higher places.**
