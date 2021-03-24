@@ -7,16 +7,16 @@ How many iterations of jigsaw generation we do when generating the village. You 
 **Increase this to make villages bigger.**
 
 # VILLAGE_MAX_DISTANCE
-``Integer. 0-2147483648 (Default: 35)``
+``Integer. 0-2147483648 (Default: 34)``
 
-Minimum distance in chunks between villages. Must be greater than ``VILLAGE_MIN_DISTANCE``.
-**Lower this if you find villages too be too uncommon.**
+The minimum distance in chunks between villages. Must be greater than ``VILLAGE_MIN_DISTANCE``.
+**Lower this if you find villages to be too uncommon.**
 
 # VILLAGE_MIN_DISTANCE
 ``Integer. 0-2147483648 (Default: 18)``
 
-Minimum distance in chunks between villages. Must be smaller than ``VILLAGE_MAX_DISTANCE``.
-**Lower this if you find villages too be too uncommon.**
+The minimum distance in chunks between villages. Must be smaller than ``VILLAGE_MAX_DISTANCE``.
+**Lower this if you find villages to be too uncommon.**
 
 # VILLAGE_MAX_DISTANCE_ABOVE_SEALEVEL 
 ``Integer. 0-2147483648 (Default: 12)``
